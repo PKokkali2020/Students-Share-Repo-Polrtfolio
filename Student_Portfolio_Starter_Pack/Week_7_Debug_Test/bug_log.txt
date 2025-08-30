@@ -1,0 +1,15 @@
+Week 7 - Bug Log
+========================
+
+1. Bug Found:
+- Description:
+- File: buggy_script.py
+- Problem: (e.g. SQL injection risk, wrong column, crash, etc.)
+
+2. Fix Applied:
+- Description of what you changed
+
+3. Test Case:
+- What input did you test?
+- What was the expected output?
+- What was the actual result?

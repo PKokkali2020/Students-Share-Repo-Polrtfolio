@@ -1,0 +1,45 @@
+Week 2 – Database Query Task
+=================================
+
+📋 Objective:
+Use SQL queries in Python to explore and retrieve data from a sample database called `assignment_planner.db`.
+
+🗃️ Table: assignments
+----------------------
+| Column     | Type     | Description                  |
+|------------|----------|------------------------------|
+| id         | INTEGER  | Unique task ID               |
+| title      | TEXT     | Name of the assignment       |
+| due_date   | TEXT     | Due date (format: YYYY-MM-DD)|
+| course     | TEXT     | Course name                  |
+| completed  | BOOLEAN  | 0 = not done, 1 = completed  |
+
+✅ Example Queries:
+--------------------
+1. List all completed assignments:
+```sql
+SELECT * FROM assignments WHERE completed = 1;
+```
+
+2. Show tasks due before October 10, 2025:
+```sql
+SELECT title, due_date FROM assignments WHERE due_date < '2025-10-10';
+```
+
+3. Get assignments for "Foundations of Computing":
+```sql
+SELECT * FROM assignments WHERE course = 'Foundations of Computing';
+```
+
+✍️ Your Task:
+---------------
+- Open `week2_assignment_queries.py` in PyCharm or Thonny.
+- Modify or add your own SQL queries.
+- Comment your code to explain what each query does.
+- Explore filters using WHERE, AND, OR, and comparisons (<, =, LIKE, etc).
+
+📦 Files Provided:
+------------------
+- assignment_planner.db
+- week2_assignment_queries.py
+- This guide
